@@ -1,16 +1,16 @@
 from pyscript import display, document
 
 #CONDITIONAL STATEMENTS: lets program make decisions (true / false? --> does code only when conditions are met)
+
+#python uses indentation (4 spaces) to define code blocks
+
+
+#IF STATEMENT: used to execute code ONLY IF condition is TRUE
+
 battery = 9
 
 if battery < 20:
     display("Charge phone!")
-else:
-    display("Still good!")
-
-#python uses indentation (4 spaces) to define code blocks
-
-#IF STATEMENT: used to execute code ONLY IF condition is TRUE
 
 
 #IF-ELSE STATEMENT: used to execute code if condition is TRUE; executes different code if condition is FALSE
@@ -27,7 +27,8 @@ display("How are you?")
 #IF-ELIF-ELSE STATEMENT: used when there are multiple conditions to be checked; gives alt codes based on first condition
 #CONDITIONALS ARE KINDA LIKE TRAFFIC LIGHTS
 
-light = str(input("Enter the color of the light: "))
+light = input("Enter the color of the light: ") # <-- needs a python thingy that vs code doesnt have
+# use https://www.online-python.com/ to run stuff that doesnt work here
 
 if light == "green":
     display("Go!")
@@ -36,3 +37,12 @@ elif light == "yellow":
     display("Set!")
 elif light == "red":
     display("Ready!")
+
+#TABLE
+# |   STATEMENT   | DESCRIPTION (its pretty long for a fake table) |
+# |---------------|-----------------------------------------------------------------------------|
+# |     if        | gives code to execute if condition is true                                  |
+# |    elif       | gives code to execute if previous condition is false and this one is true   |
+# |    else       | gives code to execute if all previous conditions are false                  |
+# |    pass       | place holder; avoid user errors                                             |
+# |---------------|-----------------------------------------------------------------------------|
