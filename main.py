@@ -2,7 +2,7 @@ from pyscript import display, document
 
 #CONDITIONAL STATEMENTS: lets program make decisions (true / false? --> does code only when conditions are met)
 
-#python uses indentation (4 spaces) to define code blocks
+#python uses indentation (4 spaces) to define code blocks --> wrong indentation wont read
 
 
 #IF STATEMENT: used to execute code ONLY IF condition is TRUE
@@ -18,7 +18,7 @@ if battery < 20:
 name = "Mikmikk"
 
 if name == "Mikmikk":
-    display("Hi babyy")
+    display("Hi babyy, I missed youuu!")
 else:
     display("Yow!")
 display("How are you?")
@@ -37,6 +37,8 @@ elif light == "yellow":
     display("Set!")
 elif light == "red":
     display("Ready!")
+
+#PYTHON EVALS BY ORDER; IF THE 1ST CONDITION IS TRUE, IT DOESN'T CHECK THE OTHERS
 
 #TABLE
 # |   STATEMENT   | DESCRIPTION (its pretty long for a fake table) |
