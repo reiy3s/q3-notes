@@ -3,7 +3,7 @@ from pyscript import display, document
 #CONDITIONAL STATEMENTS: lets program make decisions (true / false? --> does code only when conditions are met)
 
 battery = 9
-    if batter < 20:
+    if battery < 20:
         display("Charge phone!")
     else:
         display("Still good!")
