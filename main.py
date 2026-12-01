@@ -48,3 +48,16 @@ elif light == "red":
 # |    else       | gives code to execute if all previous conditions are false                  |
 # |    pass       | place holder; avoid user errors                                             |
 # |---------------|-----------------------------------------------------------------------------|
+
+#LOGICAL OPERATORS: combines multiple conditions for complex decision making
+
+x = 4
+y = 4
+z = 8
+
+if x==z and y==z:
+    display("x and y are equal to z")
+elif x>y or y>z:
+    display("y is greater than z")
+else:
+    display("y is less than z")
