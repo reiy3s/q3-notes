@@ -4,9 +4,9 @@ from pyscript import display, document
 
 battery = 9
     if batter < 20:
-        display("Charge phone")
+        display("Charge phone!")
     else:
-        display("")
+        display("Still good!")
 
 #python uses indentation (4 spaces) to define code blocks
 
@@ -16,3 +16,5 @@ name = "Mikmikk"
     else:
         display("Yow!")
     display("How are you?")
+
+#IF STATEMENT: used to execute code ONLY IF condition is TRUE
