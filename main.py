@@ -12,6 +12,7 @@ else:
 
 #IF STATEMENT: used to execute code ONLY IF condition is TRUE
 
+
 #IF-ELSE STATEMENT: used to execute code if condition is TRUE; executes different code if condition is FALSE
 
 name = "Mikmikk"
@@ -22,6 +23,8 @@ else:
     display("Yow!")
 display("How are you?")
 
+
+#IF-ELIF-ELSE STATEMENT: used when there are multiple conditions to be checked; gives alt codes based on first condition
 #CONDITIONALS ARE KINDA LIKE TRAFFIC LIGHTS
 
 light = str(input("Enter the color of the light: "))
